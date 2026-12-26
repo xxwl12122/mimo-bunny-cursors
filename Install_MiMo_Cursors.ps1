@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== MiMo Bunny Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== MiMo Bunny Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 元气橙白 Orange（元气橙白 + 深棕描边 + 软兔耳与绒兔尾，推荐）"
